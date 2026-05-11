@@ -1,0 +1,43 @@
+{
+  "source": "dataset.npz",
+  "n_samples": 5000,
+  "n_channels": 4,
+  "n_timesteps": 12,
+  "class_names": [
+    "1_ciclo",
+    "2_ciclos",
+    "3_ciclos",
+    "cafe",
+    "background"
+  ],
+  "class_mapping": {
+    "1_ciclo": 0,
+    "2_ciclos": 1,
+    "3_ciclos": 2,
+    "cafe": 3,
+    "background": 4
+  },
+  "idx_to_name": {
+    "0": "1_ciclo",
+    "1": "2_ciclos",
+    "2": "3_ciclos",
+    "3": "cafe",
+    "4": "background"
+  },
+  "background_composition": {
+    "afloramento": 167,
+    "agua": 167,
+    "campo1": 167,
+    "campo2": 167,
+    "mata_galeria": 166,
+    "savana": 166
+  },
+  "statistics": {
+    "1_ciclo": 1000,
+    "2_ciclos": 1000,
+    "3_ciclos": 1000,
+    "cafe": 1000,
+    "background": 1000
+  },
+  "created": "2026-01-13T14:55:04.102743"
+}
