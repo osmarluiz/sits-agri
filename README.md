@@ -38,6 +38,11 @@ pip install -e ".[notebooks]"   # if you need Jupyter
 
 For full setup including dataset and model checkpoint locations, see [`docs/SETUP.md`](docs/SETUP.md).
 
+> **First time on a new machine?** The scripts currently contain hardcoded paths from the
+> original dev machine. Read [`docs/MIGRATION.md`](docs/MIGRATION.md) — it lists every
+> file/line to change and proposes a `config.py` pattern. Drop it into your local Claude
+> and it can do the port for you in one pass.
+
 ## Pipelines
 
 ### IGARSS paper (4 classes)
